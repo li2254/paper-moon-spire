@@ -1,3 +1,7 @@
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/li2254/paper-moon-spire/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/li2254/paper-moon-spire/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+
 # 纸月塔 Paper Moon Spire
 
 纸艺剪纸风 roguelike 卡牌构筑游戏。月亮是纸折的，塔也是——你扮演小小折纸师，
@@ -46,7 +50,7 @@
 
 ```
 main.ts                 Node 入口：暂存 game/+screenshots/ 到 dist/ 并写 dossier.json
-vendor/makefun-game.ts  官方 kit（占位，提交前须替换为官方原样文件）
+vendor/makefun-game.ts  官方 kit 原样文件
 game/index.html         游戏本体（单文件，HTML/CSS/JS，SVG 纸艺角色）
 screenshots/            4 张真实渲染截图（1280×800 JPG）
 LICENSE                 MIT
